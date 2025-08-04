@@ -6,6 +6,12 @@ def hitung_luas_persegi_panjang(panjang, lebar):
 def hitung_luas_lingkaran(jari_jari):
     return math.pi * jari_jari ** 2
 
+def hitung_luas_segitiga(alas, tinggi):
+    return 0.5 * alas * tinggi
+
+def hitung_luas_persegi(sisi):
+    return sisi * sisi
+
 def main():
     print("=== Program Menghitung Luas Bangun Datar ===")
     print("1. Persegi Panjang")
@@ -35,7 +41,6 @@ def main():
         try:
             alas = float(input("Masukkan panjang alas segitiga: "))
             tinggi = float(input("Masukkan tinggi segitiga: "))
-            luas = 0.5 * alas * tinggi
             print(f"Luas segitiga dengan alas {alas} dan tinggi {tinggi} adalah {luas}")
         except ValueError:
             print("Input tidak valid. Masukkan angka.")
@@ -43,7 +48,6 @@ def main():
         print("Program Menghitung Luas Persegi")
         try:
             sisi = float(input("Masukkan panjang sisi persegi: "))
-            luas = sisi * sisi
             print(f"Luas persegi dengan sisi {sisi} adalah {luas}")
         except ValueError:
             print("Input tidak valid. Masukkan angka.")
